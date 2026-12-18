@@ -6,7 +6,7 @@ is produced by the scripts below from public data.
 ## Data
 | Folder | Dataset | Source |
 |---|---|---|
-| `data/` | data.rar is available inn data/ folder and can be extracted |
+| `data/` | data.zip is available in data/ folder and can be extracted |
 
 ## Datasets downloaded from:
 | The datasets were downloaded from public repositories published by authors` |
