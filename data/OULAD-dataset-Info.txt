@@ -1,0 +1,3 @@
+As per Githun files uploading policy, a maximum of 25 mb file can be uploaded. The current file size of OULAD dataset is 442 mb which can be downloaded from the publically available link: (https://analyse.kmi.open.ac.uk/open dataset).
+
+After downloading the dataset, keep it inside data/ folder  and name it as "oulad".
